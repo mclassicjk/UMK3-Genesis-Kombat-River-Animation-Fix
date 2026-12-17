@@ -1,5 +1,5 @@
 # Ultimate Mortal Kombat 3 (Sega Genesis) - Kombat River Animation Restoration
-
+![Kombat River Animated Preview](preview.gif)
 ## Overview
 
 This project restores a long-hidden visual detail in the **Sega Genesis / Mega Drive** port of **Ultimate Mortal Kombat 3** (built directly on top of the original retail USA ROM, `CRC32: 7290770D`): **the animated toxic river in the `Kombat River` stage**.
