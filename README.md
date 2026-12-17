@@ -20,9 +20,7 @@ In the official retail release, the river surface in the `Kombat River` stage ap
 * **Stage Modified:** `Kombat River`
 * **Method:** Direct binary restoration, activating the unused native animation routines without altering core gameplay code.
 
-## How to Play
 
-1. Download the **Fixed ROM** (`CRC32: 30BE69CB`) via the link below.
 ## Download
 
 Download the **Fixed ROM** (`CRC32: 30BE69CB`) here: **[Download Ultimate Mortal Kombat 3 - Kombat River Animation Fix](https://archive.org/details/ultimate-mortal-kombat-3-gold-edition)**
